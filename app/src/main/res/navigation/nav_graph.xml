@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mainFragment">
+
+    <!-- Главный фрагмент -->
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.example.zad4.MainFragment"
+        android:label="Главная">
+        <action
+            android:id="@+id/action_main_to_history"
+            app:destination="@id/historyFragment" />
+    </fragment>
+
+    <!-- Фрагмент истории -->
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.example.zad4.HistoryFragment"
+        android:label="История">
+        <action
+            android:id="@+id/action_history_to_edit"
+            app:destination="@id/editFactFragment" />
+    </fragment>
+
+    <!-- Фрагмент редактирования -->
+    <fragment
+        android:id="@+id/editFactFragment"
+        android:name="com.example.zad4.EditFactFragment"
+        android:label="Редактировать факт">
+        <argument
+            android:name="factId"
+            app:argType="string" />
+        <argument
+            android:name="number"
+            app:argType="integer" />
+        <argument
+            android:name="factText"
+            app:argType="string" />
+        <argument
+            android:name="date"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

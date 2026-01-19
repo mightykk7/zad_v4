@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <!-- Заголовок -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=" Факты о числах"
+        android:textSize="26sp"
+        android:textColor="@color/primary_dark"
+        android:textStyle="bold"
+        android:layout_marginBottom="36dp"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Поле ввода -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Введите число:"
+        android:textSize="16sp"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="8dp"
+        android:layout_gravity="start"/>
+
+    <EditText
+        android:id="@+id/editNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:textSize="18sp"
+        android:background="@drawable/rounded_edittext"
+        android:padding="16dp"
+        android:textColor="@color/text_primary"
+        android:hint="Например: 42"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Кнопка получения факта -->
+    <Button
+        android:id="@+id/btnGetFact"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=" Получить факт"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Карточка с фактом -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rounded_card"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" Факт:"
+            android:textSize="18sp"
+            android:textColor="@color/primary"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/textFact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="@color/text_primary"
+            android:lineSpacingExtra="4dp"
+            android:text="Здесь появится интересный факт о числе"
+            android:gravity="center"
+            android:textAlignment="center"/>
+
+    </LinearLayout>
+
+    <!-- Кнопка истории -->
+    <Button
+        android:id="@+id/btnGoToHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=" История фактов"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        android:background="@drawable/rounded_button_secondary"
+        android:layout_marginTop="24dp"/>
+
+</LinearLayout>
